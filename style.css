@@ -1,0 +1,89 @@
+*{margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #0d1b2a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 400px;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid  hsl(229, 25%, 31%);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.score {
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.score span {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.game {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+.circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  background: white;
+  color: black;
+}
+
+
+.paper {
+  border: 8px solid  hsl(229, 64%, 46%);
+}
+
+.scissors {
+  border: 8px solid  hsl(39, 89%, 49%);
+}
+
+.rock {
+  border: 8px solid hsl(349, 71%, 52%);
+}
+
+@media (max-width: 480px) {
+  .circle {
+    width: 70px;
+    height: 70px;
+    font-size: 24px;
+  }
+
+  .header h1 {
+    font-size: 14px;
+  }
+}
